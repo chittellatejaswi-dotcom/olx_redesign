@@ -1,0 +1,160 @@
+.topbar {
+  background: #eff1f3;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+  text-decoration: none;
+}
+
+.brand-name {
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.brand-name span {
+  color: var(--sell-blue);
+}
+
+.brand-tagline {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.nav a {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+.user-chip {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-size: 0.9rem;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  font: inherit;
+  font-weight: 600;
+  color: var(--brand);
+  cursor: pointer;
+  padding: 0;
+}
+
+.link-btn:hover {
+  text-decoration: underline;
+}
+
+.nav a.btn-sell {
+  background: var(--card);
+  border-radius: 24px;
+  padding: 8px 22px;
+  border: 5px solid;
+  border-color: var(--sell-yellow) var(--sell-blue) var(--accent) var(--sell-yellow);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.category-bar {
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+}
+
+.category-list {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 10px 0;
+}
+
+.category-chip {
+  white-space: nowrap;
+  text-decoration: none;
+  padding: 6px 14px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  font-size: 0.9rem;
+  background: var(--card);
+}
+
+.category-chip:hover {
+  border-color: var(--brand);
+}
+
+.category-chip.active {
+  background: var(--brand);
+  color: #fff;
+  border-color: var(--brand);
+}
+
+.hero {
+  margin: 20px 0;
+  padding: 24px;
+  border-radius: 8px;
+  background: var(--brand);
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.hero h1 {
+  margin: 0 0 6px;
+}
+
+.hero p {
+  margin: 0;
+  opacity: 0.9;
+}
+
+.section-title {
+  font-size: 1.3rem;
+  margin: 24px 0 12px;
+}
+
+.footer {
+  background: var(--brand);
+  color: #fff;
+  padding: 16px 0;
+  font-size: 0.85rem;
+}
+
+.footer .container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.footer .muted {
+  color: #a9c3c5;
+}

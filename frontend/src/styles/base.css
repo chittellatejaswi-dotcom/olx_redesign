@@ -1,0 +1,81 @@
+:root {
+  --brand: #002f34;
+  --accent: #23e5db;
+  --sell-yellow: #ffce32;
+  --sell-blue: #3a77ff;
+  --bg: #f2f4f5;
+  --card: #ffffff;
+  --border: #d8dfe0;
+  --muted: #5f6f71;
+  --danger: #d93025;
+  --success: #1e8e3e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--brand);
+  margin: 0;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+a {
+  color: var(--brand);
+}
+
+h1 {
+  font-size: 1.6rem;
+  margin: 0 0 16px;
+}
+
+h3 {
+  margin: 0 0 10px;
+}
+
+.container {
+  width: min(1200px, 94%);
+  margin: 0 auto;
+}
+
+.page {
+  padding: 24px 0 40px;
+}
+
+.narrow {
+  max-width: 720px;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.small {
+  font-size: 0.85rem;
+}
+
+.pre-line {
+  white-space: pre-line;
+}
+
+.empty {
+  color: var(--muted);
+  padding: 24px 0;
+}
+
+.stack > * + * {
+  margin-top: 16px;
+}
